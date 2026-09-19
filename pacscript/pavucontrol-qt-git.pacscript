@@ -2,7 +2,7 @@
 
 _pkgname='pavucontrol-qt'
 pkgname="$_pkgname-git"
-pkgver=2.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc='Qt port of pavucontrol'
 arch=('amd64')

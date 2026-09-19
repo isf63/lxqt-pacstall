@@ -2,7 +2,7 @@
 
 _pkgname=qtermwidget
 pkgname=$_pkgname-git
-pkgver=2.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc="A terminal widget for Qt, used by QTerminal"
 arch=('amd64')

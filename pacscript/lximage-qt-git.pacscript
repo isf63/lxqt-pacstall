@@ -2,7 +2,7 @@
 
 _pkgname=lximage-qt
 pkgname=$_pkgname-git
-pkgver=2.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc="The LXQt image viewer"
 arch=('amd64')

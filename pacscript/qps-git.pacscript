@@ -2,7 +2,7 @@
 
 _pkgname=qps
 pkgname=$_pkgname-git
-pkgver=2.12.0
+pkgver=0.git
 pkgrel=1
 pkgdesc='Qt process manager'
 arch=('amd64')

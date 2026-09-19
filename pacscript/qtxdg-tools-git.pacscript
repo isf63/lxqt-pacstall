@@ -2,7 +2,7 @@
 
 _pkgname=qtxdg-tools
 pkgname=$_pkgname-git
-pkgver=4.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc="User tools for libqtxdg"
 arch=('amd64')

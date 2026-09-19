@@ -2,7 +2,7 @@
 
 _pkgname=lxqt-config
 pkgname=$_pkgname-git
-pkgver=2.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc="LXQt system configuration."
 arch=('amd64')
@@ -12,8 +12,8 @@ depends=('libqt6gui6' 'libxi6' 'libxcursor1' 'libkf6screen8' 'libkscreen-bin' 'l
 makedepends=('git' 'cmake' 'lxqt-build-tools' 'libudev-dev'
              'libxi-dev' 'libxcb-randr0-dev' 'libxcursor-dev'
              'xserver-xorg-input-libinput' 'xserver-xorg-input-libinput-dev'
-             'libkf6windowsystem-dev' 'libkscreen-dev' 'qt6-tools-dev'
-             'qt6-svg-dev' 'libglib2.0-dev')
+             'libkf6windowsystem-dev' 'libkscreen-dev'
+             'qt6-base-private-dev' 'qt6-tools-dev' 'qt6-svg-dev' 'libglib2.0-dev')
 provides=("$_pkgname=$pkgver")
 conflicts=("$_pkgname")
 source=("git+https://github.com/lxqt/$_pkgname.git")

@@ -2,7 +2,7 @@
 
 _pkgname=obconf-qt
 pkgname=$_pkgname-git
-pkgver=0.16.6
+pkgver=0.git
 pkgrel=1
 pkgdesc='Openbox configuration tool. Qt port of ObConf'
 arch=('amd64')

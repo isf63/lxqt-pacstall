@@ -2,7 +2,7 @@
 
 _pkgname=lxqt-archiver
 pkgname=$_pkgname-git
-pkgver=1.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc=" A simple & lightweight desktop-agnostic Qt file archiver"
 arch=('amd64')

@@ -2,7 +2,7 @@
 
 _pkgname=lxqt-sudo
 pkgname=$_pkgname-git
-pkgver=2.2.0
+pkgver=0.git
 pkgrel=1
 pkgdesc="Qt front-end for sudo. Part of but not restricted to LXQt."
 arch=('amd64')

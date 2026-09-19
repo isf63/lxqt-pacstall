@@ -2,7 +2,7 @@
 
 _pkgname=libdbusmenu-lxqt
 pkgname=$_pkgname-git
-pkgver=0.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc='A library that provides a Qt implementation of the DBusMenu spec'
 arch=('amd64')

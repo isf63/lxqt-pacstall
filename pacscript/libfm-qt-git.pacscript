@@ -2,7 +2,7 @@
 
 _pkgname=libfm-qt
 pkgname=$_pkgname-git
-pkgver=2.3.1
+pkgver=0.git
 pkgrel=1
 pkgdesc='Qt port of libfm, a library providing components to build desktop file managers'
 arch=('amd64')

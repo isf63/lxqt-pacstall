@@ -2,7 +2,7 @@
 
 _pkgname=screengrab
 pkgname=$_pkgname-git
-pkgver=3.0.0
+pkgver=0.git
 pkgrel=1
 pkgdesc="Crossplatform tool for grabbing screenshots of your desktop."
 arch=('amd64')

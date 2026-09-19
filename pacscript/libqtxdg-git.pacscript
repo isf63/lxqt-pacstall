@@ -2,7 +2,7 @@
 
 _pkgname=libqtxdg
 pkgname=$_pkgname-git
-pkgver=4.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc="Library providing freedesktop.org specs implementations for Qt."
 arch=('amd64')

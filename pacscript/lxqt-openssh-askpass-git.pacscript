@@ -2,7 +2,7 @@
 
 _pkgname=lxqt-openssh-askpass
 pkgname=$_pkgname-git
-pkgver=2.2.0
+pkgver=0.git
 pkgrel=1
 pkgdesc='LXQt OpenSSH password prompt'
 arch=('amd64')

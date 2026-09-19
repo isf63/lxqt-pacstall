@@ -2,7 +2,7 @@
 
 _pkgname=lxqt-wayland-session
 pkgname=$_pkgname-git
-pkgver=0.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc='Files needed for the LXQt Wayland Session'
 arch=('any')

@@ -2,7 +2,7 @@
 
 _pkgname=lxqt-about
 pkgname=$_pkgname-git
-pkgver=2.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc="LXQt about dialog."
 arch=('amd64')

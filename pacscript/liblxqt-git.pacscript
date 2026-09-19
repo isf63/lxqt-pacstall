@@ -2,7 +2,7 @@
 
 _pkgname=liblxqt
 pkgname=$_pkgname-git
-pkgver=2.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc="Common base library for LXQt components."
 arch=('amd64')

@@ -2,7 +2,7 @@
 
 _pkgname=lxqt-panel
 pkgname=$_pkgname-git
-pkgver=2.3.2
+pkgver=0.git
 pkgrel=1
 pkgdesc='The LXQt desktop panel'
 arch=('amd64')

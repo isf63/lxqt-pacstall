@@ -2,7 +2,7 @@
 
 _pkgname=libsysstat
 pkgname=$_pkgname-git
-pkgver=1.1.0
+pkgver=0.git
 pkgrel=1
 pkgdesc='Library to query system information like CPU and memory usage or network traffic'
 arch=('amd64')

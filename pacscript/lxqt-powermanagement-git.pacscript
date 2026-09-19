@@ -2,7 +2,7 @@
 
 _pkgname=lxqt-powermanagement
 pkgname=$_pkgname-git
-pkgver=2.3.0
+pkgver=0.git
 pkgrel=1
 pkgdesc='LXQt power management daemon'
 arch=('amd64')
