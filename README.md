@@ -5,19 +5,19 @@
 #### Prerequisites
 
 - Pacstall: https://pacstall.dev/
-- Cmake
+- CMake
 
 #### Usage
 
-- Build and install all LXQt git packages: `./install.sh all`
+- To build and install all LXQt -git packages: `./install.sh all`
 
-- Build and install only individual packages: e.g. `./install.sh lximage-qt-git qps-git`, `./install.sh lxqt-admin-git`
+- To build and install only individual packages: `./install.sh lximage-qt-git`, `./install.sh lxqt-admin-git`, ...
 
-  Note: Installing individual packages may fail as the packages depend on one another. See the build order here: https://github.com/lxqt/lxqt/wiki/Building-from-source#compiling
+  Note: Installing individual packages may fail due to unmet LXQt -git dependencies.
 
-- Update all installed packages to the most recent commits: `./update.sh`
+- To update all installed packages to the most recent commits: `./update.sh`
 
-- `apt autopurge` to remove leftover, unneeded make dependencies
+- To remove unneeded build dependencies: `sudo apt autopurge`
 
 #### TODO
 - Re-add PyQt6 bindings to qtermwidget
