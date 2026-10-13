@@ -10,8 +10,8 @@ url='https://lxqt-project.org'
 license=('GPL-2.0-only')
 depends=('libqt6gui6' 'libgcc-s1' 'libfm-qt-git' 'libglib2.0-0t64' 'hicolor-icon-theme'
          'libxcb-shape0-dev' 'libxcb-render0-dev' 'libxcb-util1' 'layer-shell-qt' 'lxqt-menu-data-git')
-makedepends=('git' 'cmake' 'lxqt-build-tools-git' 'qt6-tools-dev' 'libmenu-cache-dev'
-             'libxcb-util-dev' 'liblayershellqtinterface-dev')
+makedepends=('git' 'cmake' 'lxqt-build-tools-git' 'qt6-tools-dev' 'liblayershellqtinterface-dev'
+             'libxcb-util-dev' 'libxcb-dpms0-dev' 'libxcb-screensaver0-dev')
 provides=("${_pkgname}=${pkgver}")
 conflicts=("${_pkgname}")
 source=("git+https://github.com/lxqt/${_pkgname}.git")
