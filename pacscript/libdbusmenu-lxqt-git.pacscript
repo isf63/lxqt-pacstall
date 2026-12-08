@@ -11,7 +11,7 @@ url='https://github.com/lxqt/libdbusmenu-lxqt'
 # All source files contain "any later"
 license=('LGPL-2.0-or-later')
 depends=('libqt6core6t64')
-makedepends=('git' 'cmake' 'doxygen' 'qt6-base-dev')
+makedepends=('git' 'cmake' 'qt6-base-dev')
 #checkdepends=('dbus' 'dbus-x11' 'xvfb')
 provides=("libdbusmenu-lxqt0=$pkgver")
 conflicts=("$_pkgname")
