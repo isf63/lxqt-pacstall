@@ -9,7 +9,7 @@ arch=('amd64')
 url='https://github.com/lxqt/xdg-desktop-portal-lxqt'
 license=('custom:LGPL')
 depends=('libqt6core6t64' 'libkf6windowsystem6' 'xdg-desktop-portal' 'lxqt-qtplugin-git' 'libfm-qt-git')
-makedepends=('git' 'cmake')
+makedepends=('git' 'cmake' 'libexif-dev' 'qt6-base-dev' 'qt6-base-private-dev' 'libkf6windowsystem-dev' 'libxcb-shm0-dev' 'libxcb-util-dev' 'libxcb-cursor-dev')
 source=(git+$url)
 sha256sums=('SKIP')
 

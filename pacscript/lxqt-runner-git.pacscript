@@ -7,9 +7,9 @@ pkgrel=1
 pkgdesc='The LXQt application launcher'
 arch=('amd64')
 url="https://lxqt-project.org"
-license=('LGPL-2.1-only')
+license=('custom:LGPL-2.1-only')
 depends=('layer-shell-qt' 'libkf6windowsystem6' 'lxqt-globalkeys-git' 'libmuparser2v5')
-makedepends=('git' 'cmake' 'libmuparser-dev' 'liblayershellqtinterface-dev' 'qt6-tools-dev' 'lxqt-build-tools-git')
+makedepends=('git' 'cmake' 'libmuparser-dev' 'libkf6windowsystem-dev' 'liblayershellqtinterface-dev' 'qt6-tools-dev' 'lxqt-build-tools-git')
 provides=("$_pkgname=$pkgver")
 conflicts=("$_pkgname")
 source=("git+https://github.com/lxqt/$_pkgname.git")

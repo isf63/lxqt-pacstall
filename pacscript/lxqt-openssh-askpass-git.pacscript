@@ -7,9 +7,9 @@ pkgrel=1
 pkgdesc='LXQt OpenSSH password prompt'
 arch=('amd64')
 url="https://lxqt.github.io"
-license=('LGPL-2.1-only')
+license=('custom:LGPL-2.1-only')
 depends=('liblxqt-git')
-makedepends=('git' 'cmake' 'qt6-tools-dev' 'lxqt-build-tools-git')
+makedepends=('git' 'cmake' 'qt6-base-dev' 'qt6-svg-dev' 'libkf6windowsystem-dev' 'lxqt-build-tools-git')
 provides=("$_pkgname=$pkgver")
 conflicts=("$_pkgname")
 source=("git+https://github.com/lxqt/${_pkgname}.git")

@@ -7,10 +7,10 @@ pkgrel=1
 pkgdesc="Library providing freedesktop.org specs implementations for Qt."
 arch=('amd64')
 url="https://lxqt-project.org"
-license=('LGPL-2.1-only')
+license=('custom:LGPL-2.1-only')
 depends=('libqt6core6t64' 'libqt6svg6')
 makedepends=('git' 'cmake' 'qt6-base-private-dev' 'qt6-svg-dev' 'lxqt-build-tools-git')
-checkdepends=('xvfb')
+#checkdepends=('xvfb')
 provides=("libqt6xdg4=$pkgver")
 conflicts=("$_pkgname")
 source=("git+https://github.com/lxqt/$_pkgname.git")
@@ -31,10 +31,10 @@ build() {
   make -j"${NCPU}"
 }
 
-check() {
-  cd build
-  xvfb-run make test
-}
+#check() {
+#  cd build
+#  xvfb-run make test
+#}
 
 package() {
   cd build

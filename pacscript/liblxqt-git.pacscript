@@ -7,7 +7,7 @@ pkgrel=1
 pkgdesc="Common base library for LXQt components."
 arch=('amd64')
 url="https://lxqt-project.org"
-license=('LGPL-2.1-only')
+license=('custom:LGPL-2.1-only')
 depends=('libqt6gui6' 'libqt6dbus6' 'libpolkit-qt6-1-1' 'libkf6windowsystem6' 'libqtxdg-git' 'libxss1')
 makedepends=('git' 'cmake' 'qt6-svg-dev' 'qt6-tools-dev' 'lxqt-build-tools-git'
              'libglib2.0-dev' 'libxss-dev' 'libkf6windowsystem-dev' 'libpolkit-qt6-1-dev')

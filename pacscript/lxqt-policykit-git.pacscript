@@ -7,9 +7,9 @@ pkgrel=1
 pkgdesc="The LXQt policykit authentication agent"
 arch=('amd64')
 url="https://lxqt-project.org"
-license=('LGPL-2.1-only')
+license=('custom:LGPL-2.1-only')
 depends=('liblxqt-git' 'libpolkit-agent-1-0' 'libpolkit-qt6-1-1')
-makedepends=('git' 'cmake' 'qt6-tools-dev' 'libpolkit-agent-1-dev' 'libpolkit-qt6-1-dev'
+makedepends=('git' 'cmake' 'qt6-base-dev' 'qt6-svg-dev' 'libkf6windowsystem-dev' 'libpolkit-qt6-1-dev'
              'lxqt-build-tools-git')
 provides=("$_pkgname=$pkgver")
 conflicts=("$_pkgname")
